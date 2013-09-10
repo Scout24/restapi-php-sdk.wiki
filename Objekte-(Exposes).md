@@ -58,3 +58,24 @@ Mit der genannten Funktion erhält man alle Anhänge (Multimedia-Daten) für ein
 **exposeid** - Die ID des Exposes ist ein Pflichtparameter. Dieser Parameter übergibt die eindeutige ID des Objektes, dessen Anhänge ausgelesen werden sollen.
 
 **attachmentid** - Optional kann der Funktion der Parameter "attachmentid" mit der ID des Anhangs (z.B. ein Bild) mitgegeben werden um nur diesen einzelnen Anhang auszulesen.
+
+## Impressum auslesen
+
+Für das auslesen des Impressums, dass einem Objekt zugeordnet ist, benötigt man lediglich die ID des Objekts. Mit dieser ID kann dann folgende Funktion aufgerufen werden:
+
+```php
+<?php
+
+$aParameter = array('exposeid'=>12345678);
+$res = $oImmocaster->getExposeImprint($aParameter);
+
+?>
+```
+
+#### Rückgabe
+
+Die Funktion liefert alle Informationen zurück, die der User für das Impressum des Exposes hinterlegt hat.
+
+#### Parameter
+
+**exposeid** - Die ID des Exposes ist ein Pflichtparameter und steht für die eindeutige ID des Objektes.
