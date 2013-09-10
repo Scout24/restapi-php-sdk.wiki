@@ -86,3 +86,39 @@ Würde man den Parameter "list" von true auf false ändern, so würde man ledigl
 **city-id** - Die ID für die jeweilige Stadt.
 
 **quarter-id** - Die ID für den jeweiligen den jeweiligen Bezirk.
+
+## Suche nach ID (GeoCode)
+
+Sofern man eine Region ermittelt hat, kann man die zurückgelieferte GeoCode-ID nach Objekten durchsuchen:
+
+```php
+<?php
+
+$aParameter = array(
+  'geocodes'=>1276003001,
+  'realestatetype'=>'apartmentrent'
+);
+
+$res = $oImmocaster->regionSearch($aParameter);
+
+?>
+```
+
+#### Rückgabe
+
+Die Rückgabe für das oben genannte Beispiel würde alle Mietwohnungen (apartmentrent) für Berlin enthalten, da der Funktion als Parameter "geocodes" die GeoCode-ID von Berlin (1276003001) mitgegeben wurde. Zusätzlich erhält man die wichtigsten Daten zu jedem Objekt (Preis, Größe, Zimmeranzahl, usw.).
+
+#### Parameter
+
+**geocodes** - Die Angabe der GeoCode-ID ist Pflicht und kann nicht umgangen werden. Diese ID bezeichnet die Region in der gesucht werden soll.
+
+**realestatetype** - Der Pflichtparameter "realestatetype" muss den Typ der zu suchenden Objekte enthalten (z.B. "apartmentbuy","apartmentrent","housebuy","houserent").
+
+**channel** - Mit dem "channel" kann man Objekte aus einem Kanal wählen. Hierfür muss man Kunde bei ImmobilienScout24 sein und seine Applikation zertifizieren. Standardmäßig wird der Channel "is24" genutzt, welcher alle aktiven Objekte von ImmobilienScout24 durchsucht. Wurde die Applikation zertifiziert, kann man als Channel "hp" angeben und bekommt ausschließlich die Objekte des Kunden zurückgeliefert. Hierfür muss ebenfalls der Parameter "username" mit übergeben werden. _Es ist dringend darauf zu achten, dass das Auslesen von eigenen Objekten über den Channel "Homepage" nicht mit dem Basiszugang von IS24 funktioniert. Hierzu informiert man sich bitte direkt bei ImmobilienScout24._
+
+**username** - Hier muss die ID/Nutzername des Kunden übergeben werden, um lediglich die Objekte des jeweiligen Kunden zu durchsuchen.
+
+**fulltext** - Dem Parameter "fulltext" kann ein String übergeben werden nach dem gesucht werden soll. Dies soll die Möglichkeit geben eine "Freitext-Suche" zu entwickeln, mit der man nach Stichworten wie z.B. "provisionsfrei" suchen kann.
+
+**sorting** - Gibt an in welcher Reihenfolge die zurückgelieferten Ergebnisse sortiert werden sollen. Welche Werte genutzt werden können liegt am realestatetype.
+Übersicht: apartmentbuy (price, -price, livingspace, rooms), apartmentrent (price, -price, livingspace, rooms), housebuy (price, -price, livingspace, rooms, ground), houserent (price, -price, livingspace, rooms, ground), office (netfloorspace, totalfloorspace, price, -price,).
