@@ -35,3 +35,26 @@ Die Funktion liefert neben allen Daten (Preis, Größe, Informationen, Heizarten
 **exposeid** - Die ID des Exposes ist ein Pflichtparameter. Dieser Parameter steht für die eindeutige ID des Objektes. Arbeitet man mit eigenen Objekten und möchte ein Objekt anhand einer eigenen ID aufrufen, so gibt man als "exposeid" einfach seine ID an und hängt davor ein "ext-" (z.B. "ext-12345678").
 
 **username** - Wird nur beim Aufruf eigener Objekte über die Offer-API benötigt. Hier kann "me" für den eigenen Usernamen verwendet werden. Dafür muss die Applikation zertifiziert werden.
+
+## Attachments ermitteln
+
+Entwickelt man eine Anwendung bei der die Medienelemente (z.B. Bilder) der Objekte im Vordergrund stehen, benötigt man evtl. nur die Mediendaten und nicht die kompletten Informationen zum Objekt. Hierfür steht die Funktion "getAttachment" zur Verfügung:
+
+```php
+<?php
+
+$aParameter = array('exposeid'=>12345678);
+$res = $oImmocaster->getAttachment($aParameter);
+
+?>
+```
+
+#### Rückgabe
+
+Mit der genannten Funktion erhält man alle Anhänge (Multimedia-Daten) für ein Objekt.
+
+#### Parameter
+
+**exposeid** - Die ID des Exposes ist ein Pflichtparameter. Dieser Parameter übergibt die eindeutige ID des Objektes, dessen Anhänge ausgelesen werden sollen.
+
+**attachmentid** - Optional kann der Funktion der Parameter "attachmentid" mit der ID des Anhangs (z.B. ein Bild) mitgegeben werden um nur diesen einzelnen Anhang auszulesen.
