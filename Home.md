@@ -6,7 +6,7 @@ ImmobilienScout24 gibt Keys mit unterschiedlichen Berechtigungen aus. Bitte prü
 - Abfragen von Listen mit eigenen Objekten (Maklerobjekte) ist nur erlaubt, wenn ein Account bei IS24 besteht. (Außer Basis-Account!).
 - Export von Objekten sowie die Abfrage aller eigenen Objekte benötigt eine Berechtigung die extra bei IS24 anzufragen ist.
 
-### Dokumentation
+## Dokumentation
 
 **[Einführung](https://github.com/Immocaster/php-sdk/wiki/Einführung)**
 
