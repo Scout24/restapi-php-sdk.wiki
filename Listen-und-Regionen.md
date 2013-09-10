@@ -157,3 +157,29 @@ Als Rückgabe erhält man für das obige Beispiel eine Liste mit allen Mietwohnu
 
 **sorting** - Gibt an in welcher Reihenfolge die zurückgelieferten Ergebnisse sortiert werden sollen. Welche Werte genutzt werden können liegt am realestatetype.
 Übersicht: apartmentbuy (price, -price, livingspace, rooms), apartmentrent (price, -price, livingspace, rooms), housebuy (price, -price, livingspace, rooms, ground), houserent (price, -price, livingspace, rooms, ground), office (netfloorspace, totalfloorspace, price, -price,).
+
+## Alle eigenen Objekte (Maklerobjekte)
+
+Nachdem man die Applikation zertifiziert hat (und die Berechtigung für diese Funktion von IS24 hat), gestaltet sich der Aufruf relativ einfach mit nur einer Zeile Code:
+
+```php
+<?php
+
+$oImmocaster->fullUserSearch(array());
+
+?>
+```
+
+#### Rückgabe
+
+Als Rückgabe erhält man eine Liste mit allen Objekten, die man selbst in der Administration bei ImmobilienScout24 hinterlegt hat. Hierbei muss man beachten, welche Filter man hinterlegt. Diese werden in Form von Parametern innerhalb des Arrays mitgegeben.
+
+#### Parameter
+
+**username** - Der Benutzername kann angegeben werden, wird aber per Default mit dem Wert "me" übergeben. Somit werden immer die Objekte des Benutzers ausgelesen, auf den die Applikation zertifiziert wurde.
+
+**channel** - Channel (Kanal) in dem die Immobilien bei ImmobilienScout24 angelegt wurden (z.B. "IS24" für alle bei ImmobilienScout24 veröffentlichten Objekte, oder auch "homepage" für alle Objekte die bei ImmobilienScout24 beim anlegen für die Homepage veröffentlicht wurden. Hier können auch IDs für Börsen hinterlegt werden.).
+
+**pagesize** - Gibt an die Anzahl der Objekte pro Seite an.
+
+**pagenumber** - Gibt die aktuelle Seitenzahl an, die ausgelesen werden soll.
