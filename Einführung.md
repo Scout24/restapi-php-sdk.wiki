@@ -53,3 +53,56 @@ $oImmocaster->setReadingType('curl');
 
 ?>
 ```
+
+## Mit JSON arbeiten
+
+Häufig benötigt man JSON anstatt XML als Antwort von der API. Dadurch ist das Ergebnis zwar nicht mehr so übersichtlich zu lesen wie es bei strukturierten XML der Fall ist, aber schneller im Datenaustausch. Besonders bei der Arbeit mit JavaScript ist es hilfreich mit JSON zu arbeiten, da außerdem lästige Parsing-Vorgänge entfallen. Um von XML auf JSON umzuschalten, wird lediglich folgende zusätzliche Zeile im Code benötigt:
+
+```php
+<?php
+
+$oImmocaster->setContentResultType('json');
+
+?>
+```
+
+## Mit Datenbank verbinden
+
+
+Für einige Abfragen wird eine MySql-Datenbank benötigt. Innerhalb der Datenbank wird ein AccessToken beim zertifizieren der Applikation gespeichert. Dieser wird benötigt um das 3-legged-oauth von ImmobilienScout24 zu nutzen und z. B. die Suche auf Maklerobjekte einzugrenzen. Folgender Code legt eine Tabelle in der Datenbank an in der später der AccessToken gespeichert wird:
+
+```php
+<?php
+
+$aDatabase = array(
+  'mysql',
+  'Host',
+  'Benutzer',
+  'Passwort',
+  'Datenbankname'
+);
+$oImmocaster->setDataStorage($aDatabase);
+
+?>
+```
+
+Innerhalb des Arrays müssen natürlich die Angaben für die Datenbank gemacht werden. Host, Benutzer, Passwort und Datenbankname müssen mit den Daten der MySql-Datenbank ersetzt werden. Die Datenbank muss natürlich vor dem Aufrufen dieser Funktion angelegt werden. Die Tabelle in der die Token gespeichert werden, wird über das Immocaster SDK automatisch angelegt. Somit muss kein Dump eingespielt werden. Soll ein anderer Name für die Tabelle verwendet werden als der Standardname "Immocaster_Storage", kann man der Funktion ein zusätzlichen Parameter mitgeben:
+
+```php
+<?php
+$aDatabase = array(
+  'mysql',
+  'Host',
+  'Benutzer',
+  'Passwort',
+  'Datenbankname'
+);
+$oImmocaster->setDataStorage(
+  $aDatabase,
+  'Immocaster',
+  'MeineTabelle'
+);
+?>
+```
+
+Dieser Code würde eine Tabelle mit dem Namen "MeineTabelle" anlegen. Der zweite Parameter ist der Namespace für die Variablen, die bei der Nutzung des 3-legged-oauths in die Session geschrieben werden müssen.
