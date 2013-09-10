@@ -11,3 +11,7 @@ ImmobilienScout24 gibt Keys mit unterschiedlichen Berechtigungen aus. Bitte prü
 **[Einführung](https://github.com/Immocaster/php-sdk/wiki/Einführung)**
 
 In der Einführung werden grundlegende Einstellungen erklärt, die für die Nutzung des SDK nötig sind. Z.b. erfahren Sie wie man sich mit der Applikation verbindet, oder man eine Applikation zertifiziert um auf seine eignen Objekte zugreifen zu können.
+
+**[Listen und Regionen](https://github.com/Immocaster/php-sdk/wiki/Listen-und-Regionen)**
+
+Dieser Bereich zeigt Möglichkeiten auf komplette Listen zuzugreifen. Das heißt es werden die Hauptinfos zu einer bestimmten Suche (z.B. nach einer Region) zurückgeliefert.
