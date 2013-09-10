@@ -15,3 +15,5 @@ In der Einführung werden grundlegende Einstellungen erklärt, die für die Nutz
 **[Listen und Regionen](https://github.com/Immocaster/php-sdk/wiki/Listen-und-Regionen)**
 
 Dieser Bereich zeigt Möglichkeiten auf komplette Listen zuzugreifen. Das heißt es werden die Hauptinfos zu einer bestimmten Suche (z.B. nach einer Region) zurückgeliefert.
+
+**[Objekte (Exposes)](https://github.com/Immocaster/php-sdk/wiki/Objekte-(Exposes))**
