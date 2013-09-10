@@ -16,4 +16,6 @@ In der Einführung werden grundlegende Einstellungen erklärt, die für die Nutz
 
 Dieser Bereich zeigt Möglichkeiten auf komplette Listen zuzugreifen. Das heißt es werden die Hauptinfos zu einer bestimmten Suche (z.B. nach einer Region) zurückgeliefert.
 
-**[Objekte (Exposes)](https://github.com/Immocaster/php-sdk/wiki/Objekte-(Exposes))**
+**[Objekte (Exposes)](https://github.com/Immocaster/php-sdk/wiki/Objekte)**
+
+Das Kapitel Objekte zeigt wie man alle Informationen oder auch Mediendaten zu einem einzelnen Objekt (Expose) erhält.
