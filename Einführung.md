@@ -106,3 +106,32 @@ $oImmocaster->setDataStorage(
 ```
 
 Dieser Code würde eine Tabelle mit dem Namen "MeineTabelle" anlegen. Der zweite Parameter ist der Namespace für die Variablen, die bei der Nutzung des 3-legged-oauths in die Session geschrieben werden müssen.
+
+## Applikation zertifizieren
+
+**Es ist dringend darauf zu achten, dass das Auslesen von eigenen Objekten über den Channel "Homepage" nicht mit dem Basiszugang von IS24 funktioniert. Hierzu informiert man sich bitte direkt bei ImmobilienScout24.**
+
+Vor dem zertifizieren einer Applikation muss eine Verbindung zu einer Datenbank hergestellt werden. Anschließend kann folgender Code eingebunden und ausgeführt werden:
+
+```php
+<?php
+if(isset($_GET['main_registration'])||isset($_GET['state']))
+{
+  $aParameter = array(
+    'callback_url'=>'http://meine-immocaster-app.tld/',
+    'verifyApplication'=>true
+  );
+  if($oImmocaster->getAccess($aParameter))
+  {
+    echo 'Registrierung war erfolgreich.';
+  }
+}
+else
+{
+  echo '<a href="'.$PHP_SELF.'?main_registration=1'.'">
+  Applikation zertifizieren</a>';
+}
+?>
+```
+
+Natürlich muss der Wert von "callback_url" richtig gesetzt sein. Dies ist eine häufige Fehlerquelle, da oftmals nicht die komplette URL angegeben wird. Die URL muss 100% der URL entsprechen, auf dem der Code eingebunden wird. D. h. mit Unterverzeichnissen und Parametern (z. B. https://www.meine-immocaster-url.de/ic/test/index.php?testen=yes&immocaster=1). Nach erfolgreicher Anmeldung wurde ein AccessToken generiert, der in nun in der Datenbank hinterlegt ist. Dieser Token wird für alle weiteren Anfragen an die API genutzt, bei denen eine Zertifizierung nötig ist. Ob die Zertifizierung erfolgreich war kann man in der Datenbank sehen. Hier sollte nun ein Eintrag sein, der mit "APPLICATION" im Feld "ic_desc" gekennzeichnet ist. Dieser Eintrag sollte nicht per Hand aus der Datenbank gelöscht werden, da die Zertifizierung sonst erneut durchgeführt werden muss. Wenn alles geklappt hat, kann der Code zum zertifizieren wieder entfernt werden.
