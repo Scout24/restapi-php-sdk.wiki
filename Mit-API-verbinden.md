@@ -5,13 +5,10 @@ Um die Funktionen nutzen zu können die über das Immocaster SDK zur Verfügung 
 // SDK laden
 require_once('Immocaster/Sdk.php');
 
-  // Verbinden
-    $sImmobilienScout24Key = 'KEY';
-    $sImmobilienScout24Secret = 'SECRET';
-    $oImmocaster = Immocaster_Sdk::getInstance(
-    'is24',
-    $sImmobilienScout24Key,
-    $sImmobilienScout24Secret
-    );
-    ?>
+// Verbinden
+$sImmobilienScout24Key = 'KEY';
+$sImmobilienScout24Secret = 'SECRET';
+$oImmocaster = Immocaster_Sdk::getInstance('is24',$sImmobilienScout24Key,$sImmobilienScout24Secret);
+
+?>
 ```
