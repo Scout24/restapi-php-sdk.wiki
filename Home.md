@@ -19,3 +19,7 @@ Dieser Bereich zeigt Möglichkeiten auf komplette Listen zuzugreifen. Das heißt
 **[Objekte (Exposes)](https://github.com/Immocaster/php-sdk/wiki/Objekte)**
 
 Das Kapitel Objekte zeigt wie man alle Informationen oder auch Mediendaten zu einem einzelnen Objekt (Expose) erhält.
+
+**[Anbieter](https://github.com/Immocaster/php-sdk/wiki/Anbieter)**
+
+Methoden um Informationen rund um den Makler auszulesen finden Sie hier.
