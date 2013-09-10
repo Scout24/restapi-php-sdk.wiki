@@ -13,7 +13,7 @@ $res = $oImmocaster->getRegions($aParameter);
 ?>
 ```
 
-### Rückgabe
+#### Rückgabe
 
 Als Rückgabe erhält man eine Liste mit allen Regionen die mit "Ber" beginnen. Diese Liste enthält neben dem Namen der Region auch die Geo-ID und die Anzahl der gefundenen Objekte in der Region. Eine Liste könnte in etwa so aussehen.
 
@@ -32,7 +32,7 @@ Als Rückgabe erhält man eine Liste mit allen Regionen die mit "Ber" beginnen. 
     ...
 </region:regions>
 ```
-### Parameter
+#### Parameter
 
 **q** - Der Pflichtparameter "q" muss einen String übergeben, der aus mindestens drei Buchstaben besteht. Dieser String steht für die jeweilige Region, die gesucht wird. Z.b. wird bei der Suche nach "ber" u. A. die Stadt Berlin gefunden.
 
