@@ -122,3 +122,38 @@ Die Rückgabe für das oben genannte Beispiel würde alle Mietwohnungen (apartme
 
 **sorting** - Gibt an in welcher Reihenfolge die zurückgelieferten Ergebnisse sortiert werden sollen. Welche Werte genutzt werden können liegt am realestatetype.
 Übersicht: apartmentbuy (price, -price, livingspace, rooms), apartmentrent (price, -price, livingspace, rooms), housebuy (price, -price, livingspace, rooms, ground), houserent (price, -price, livingspace, rooms, ground), office (netfloorspace, totalfloorspace, price, -price,).
+
+## Suche nach Radius
+
+Für die Radius-Suche benötigt man die Geo-Koordinaten Latitude (Breite) und Longitude (Länge), die der Funktion als Parameter "geocoordinates" übergeben werden. **Hinweis: Die Geo-Koordinaten müssen vorher ermittelt werden. Dies kann man über verschiedene andere Services machen wie z.B. Google Maps.**
+
+```php
+<?php
+
+$aParameter = array(
+  'geocoordinates'=>'52.52546480183439;13.369545936584473;2',
+  'realestatetype'=>'apartmentrent'
+);
+$res = $oImmocaster->radiusSearch($aParameter);
+
+?>
+```
+
+#### Rückgabe
+
+Als Rückgabe erhält man für das obige Beispiel eine Liste mit allen Mietwohnungen die sich im Umkreis von 2 Kilometern um den Hauptbahnhof Berlin befinden, da als Geo-Koordinaten die des Berliner Hauptbahnhofs mitgegeben wurden (siehe Parameter "geocoordinates"). Mit dem Parameter "realestatetype" übergibt man die Art des Immobilientyps. In diesen Beispiel "apartmentrent", der für Mietwohnungen steht.
+
+#### Parameter
+
+**geocoordinates** - Der Parameter "geocoordinates" ist immer folgendermaßen aufgebaut: Erst Latitude, dann Longitude und dann Umkreis in dem gesucht werden soll. (Beispiel oben: Latitude (52.52546480183439);Longitude (13.369545936584473); Umkreis (2=>2 Kilometer))
+
+**realestatetype** - Der Pflichtparameter "realestatetype" muss den Typ der zu suchenden Objekte enthalten (z.B. "apartmentbuy","apartmentrent","housebuy","houserent").
+
+**channel** - Mit dem "channel" kann man Objekte aus einem Kanal wählen. Hierfür muss man Kunde bei ImmobilienScout24 sein und seine Applikation zertifizieren. Standardmäßig wird der Channel "is24" genutzt, welcher alle aktiven Objekte von ImmobilienScout24 durchsucht. Wurde die Applikation zertifiziert, kann man als Channel "hp" angeben und bekommt ausschließlich die Objekte des Kunden zurückgeliefert. Hierfür muss ebenfalls der Parameter "username" mit übergeben werden. **Es ist dringend darauf zu achten, dass das Auslesen von eigenen Objekten über den Channel "Homepage" nicht mit dem Basiszugang von IS24 funktioniert. Hierzu informiert man sich bitte direkt bei ImmobilienScout24.**
+
+**username** - Hier muss die ID/Nutzername des Kunden übergeben werden, um lediglich die Objekte des jeweiligen Kunden zu durchsuchen.
+
+**fulltext** - Dem Parameter "fulltext" kann ein String übergeben werden nach dem gesucht werden soll. Dies soll die Möglichkeit geben eine "Freitext-Suche" zu entwickeln, mit der man nach Stichworten wie z.B. "provisionsfrei" suchen kann.
+
+**sorting** - Gibt an in welcher Reihenfolge die zurückgelieferten Ergebnisse sortiert werden sollen. Welche Werte genutzt werden können liegt am realestatetype.
+Übersicht: apartmentbuy (price, -price, livingspace, rooms), apartmentrent (price, -price, livingspace, rooms), housebuy (price, -price, livingspace, rooms, ground), houserent (price, -price, livingspace, rooms, ground), office (netfloorspace, totalfloorspace, price, -price,).
