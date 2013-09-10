@@ -2,6 +2,7 @@ Um die Funktionen nutzen zu können die über das Immocaster SDK zur Verfügung 
 
 `<?php
 // SDK laden
+
 require_once('Immocaster/Sdk.php');
 // Verbinden
 $sImmobilienScout24Key = 'KEY';
