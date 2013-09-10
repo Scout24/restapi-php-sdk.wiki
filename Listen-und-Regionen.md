@@ -6,7 +6,9 @@ Für eine Suche nach einer Region benötigt man mindestens drei Buchstaben die a
 
 ```php
 <?php
+
 $aParameter = array('q'=>'Ber');
 $res = $oImmocaster->getRegions($aParameter);
+
 ?>
-``
+```
