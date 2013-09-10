@@ -1,1 +1,9 @@
 Um das SDK mit der ImmobilienScout24-API zu nutzen, benötigt man die Berechtigung von ImmobilienScout24 in Form eines Key (Benutzer) und Secret (Passwort). Diese Berechtigung kann man kostenlos auf der Website des [ImmobilienScout24 Development Center](http://developer.immobilienscout24.de/rest-api/rest-api-zugang/) beantragen.
+
+## Berechtigungen
+
+ImmobilienScout24 gibt Keys mit unterschiedlichen Berechtigungen aus. Bitte prüfen Sie deshalb vorerst, ob Sie berechtigt sind die jeweiligen Aktionen auszuführen.
+
+- Abfragen von Listen mit allen Objekten ist jedem erlaubt.
+- Abfragen von Listen mit eigenen Objekten (Maklerobjekte) ist nur erlaubt, wenn ein Account bei IS24 besteht. (Außer Basis-Account!).
+- Export von Objekten sowie die Abfrage aller eigenen Objekte benötigt eine Berechtigung die extra bei IS24 anzufragen ist.
