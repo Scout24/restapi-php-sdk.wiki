@@ -42,21 +42,14 @@ $oImmocaster->setRequestUrl('sandbox');
 ?>
 ```
 
-Der komplette Code zum Verbinden mit der Live API von ImmobilienScout24 sieht demnach folgendermaßen aus:
+## Mit cURL arbeiten
+
+Das SDK arbeitet standardmäßig mit der PHP-Funktion "file_get_contents". Da diese aus Sicherheitsgründen bei vielen Hostinganbietern deaktiviert ist, wird empfohlen das SDK mit cURL zu verwenden. Hierfür muss cURL natürlich auf dem Server oder dem Hostingpaket installiert und aktiv sein. Der Code um auf cURL umzuschalten lautet:
 
 ```php
 <?php
 
-// SDK laden
-require_once('Immocaster/Sdk.php');
-
-// Verbinden
-$sImmobilienScout24Key = 'KEY';
-$sImmobilienScout24Secret = 'SECRET';
-$oImmocaster = Immocaster_Sdk::getInstance('is24',$sImmobilienScout24Key,$sImmobilienScout24Secret);
-
-// Mit Live-API arbeiten
-$oImmocaster->setRequestUrl('live');
+$oImmocaster->setReadingType('curl');
 
 ?>
 ```
