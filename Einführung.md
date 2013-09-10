@@ -1,1 +1,1 @@
-Hier finden Sie alles was zur Einrichtung und Verbindung des SDK mit der ImmobilienScout24 API nötig ist. Beachten Sie bitten, dass für manche Aktionen spezielle Berechtigungen nötig sind. Infos dazu finden Sie hier.
+Hier finden Sie alles was zur Einrichtung und Verbindung des SDK mit der ImmobilienScout24 API nötig ist. **Beachten Sie bitten, dass für manche Aktionen spezielle Berechtigungen nötig sind.** Infos dazu finden Sie hier.
