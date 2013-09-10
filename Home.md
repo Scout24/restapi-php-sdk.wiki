@@ -10,4 +10,4 @@ ImmobilienScout24 gibt Keys mit unterschiedlichen Berechtigungen aus. Bitte prü
 
 ### Übersicht
 
-[1. Einführung](https://github.com/Immocaster/php-sdk/wiki/Einführung)
+**[Einführung](https://github.com/Immocaster/php-sdk/wiki/Einführung)**
