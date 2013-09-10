@@ -51,7 +51,7 @@ $res = $oImmocaster->geoService($aParameter);
 ?>
 ```
 
-## Rückgabe
+#### Rückgabe
 
 Man erhält für das obige Beispiel die Daten (alle Städte bzw. Kreise) für Bayern, da als "country-id" die 276 hinterlegt wurde. Die 276 steht für Deutschland. Als "region-id" wurde die 2 (für Bayern) hinterlegt. Das Ergebnis würde folgendermaßen aussehen.
 
