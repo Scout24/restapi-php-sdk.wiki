@@ -208,3 +208,10 @@ $oImmocaster->disableObject($aParameter);
 
 ?>
 ```
+
+#### Rückgabe
+Als Rückgabe erhält man die Info, ob das Deaktivieren erfolgreich war..
+
+#### Parameter
+
+**exposeid** - ID des Objects das deaktiviert werden soll. Hier wird üblicherweise die ImmobilienScout-ID angegeben. Optional kann man auch seine intern verwendete ID nutzen, die man vorher beim Export mitgegeben hat. Hierbei muss man allerdings ein "ext-" vor die ID schreiben. Das heißt aus "12345" wird zum Beispiel "ext-12345".
