@@ -23,3 +23,7 @@ Das Kapitel Objekte zeigt wie man alle Informationen oder auch Mediendaten zu ei
 **[Anbieter](https://github.com/Immocaster/php-sdk/wiki/Anbieter)**
 
 Methoden um Informationen rund um den Makler auszulesen finden Sie hier.
+
+**[Objekte exportieren](https://github.com/Immocaster/php-sdk/wiki/Objekte-exportieren)**
+
+Wie man Objekte direkt zu ImmoblienScout24 exportiert erfahren Sie hier. Außerdem werden Methoden zum Aktivieren und Deaktivieren der Objekte erklärt.
