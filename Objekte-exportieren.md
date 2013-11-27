@@ -193,9 +193,9 @@ Als Rückgabe erhält man die Information, ob der Bild-Export erfolgreich war.
 
 **estateid** - ID des Objektes dem das Bild hinzugefügt werden soll.
 
-## Objekt deaktivieren (löschen)
+## Objekt deaktivieren
 
-Objekte können für einzelen Channels (Kanäle) deaktiviert werden. Jeder Channel hat seine ID (ImmobilienScout24=10000, Homepage=10001). Zum deaktivieren ruft man folgende Funktion mit der entsprechenden ID des Objects und dem Kanal für den das Objekt deaktiviert werden soll auf:
+Objekte können für einzelnen Channels (Kanäle) deaktiviert werden. Jeder Channel hat seine ID (ImmobilienScout24=10000, Homepage=10001). Zum deaktivieren ruft man folgende Funktion mit der entsprechenden ID des Objects und dem Kanal für den das Objekt deaktiviert werden soll auf:
 
 ```php
 <?php
