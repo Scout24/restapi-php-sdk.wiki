@@ -1,13 +1,13 @@
-Um das SDK mit der ImmobilienScout24-API zu nutzen, benötigt man die Berechtigung von ImmobilienScout24 in Form eines Key (Benutzer) und Secret (Passwort). Diese Berechtigung kann man kostenlos auf der Website des [ImmobilienScout24 Development Center](http://developer.immobilienscout24.de/rest-api/rest-api-zugang/) beantragen.
+Um das SDK mit der ImmobilienScout24-API zu nutzen, benötigt man die Berechtigung von ImmobilienScout24 in Form eines Key (Benutzer) und Secret (Passwort). Diese Berechtigung kann kostenlos auf der Website des [ImmobilienScout24 Development Center](http://developer.immobilienscout24.de/rest-api/rest-api-zugang/) beantragt werden.
 
-Die API-[Registrierung](http://rest.immobilienscout24.de/restapi/security/registration) von ImmobilienScout24 bietet zwei Szenarien, die mit unterschiedlichen Berechtigungen verknüpft sind. Falls Sie eine Fehlermeldung "403 Acccess Denied" sehen, dann fehlt eine Berechtigung. Senden Sie dann bitte eine E-Mail an restapi@immobilienscout24.de mit Ihrem oAuthKey und den API-Reuqest, der die Fehlermeldung erzeugt hat.
+Die API-[Registrierung](http://rest.immobilienscout24.de/restapi/security/registration) bietet zwei Szenarien, die mit unterschiedlichen Berechtigungen verknüpft sind. Falls du eine Fehlermeldung "403 Acccess Denied" siehst, dann fehlt eine Berechtigung. Sende dann bitte eine E-Mail an restapi@immobilienscout24.de mit deinem oAuthKey und den API-Request, der die Fehlermeldung erzeugt hat.
 
 Berechtigung "IS24-Komplettbestand":
-- Erlaubt eine Suche über allen Objekten bei Immobilienscout24. Man bekommt aber keine Expose-Berechtigung. Diese kann über dieses [Formular](http://developer.immobilienscout24.de/rest-api/melde-dein-projekt-bei-uns-an) beantragt werden.
+- Erlaubt eine Suche über alle Objekten bei Immobilienscout24. Man bekommt aber keine Expose-Berechtigung. Diese kann über dieses [Formular](http://developer.immobilienscout24.de/rest-api/melde-dein-projekt-bei-uns-an) beantragt werden.
 
 Berechtigung "Objekte eines bestimmten Anbieters/Börse":
 - Erlaubt eine Suche im Objektbestand eines bestimmten Anbieters oder eine Börse. Expose-Berechtigung ist enthalten. Voraussetzung ist, dass der Anbieter über oAuth deine Applikation den Zugriff auf seine Objekte erlaubt. (Diese Abfrage funktioniert nicht, wenn der Anbieter das Produkt "Basis-Account" hat).
-- Erlaubt das Auslesen aller Objekten eines Anbieters (GET REALESTATE). Das Hochladen von Objekten zu ImmobilienScout24 bedarf eine extra Berechtigung die über restapi@immobilienscout24.de beantragt werden kann. Für diesen Usecase erstellen wir zuerst einen Sandbox-Zugang, damit man in einer Testumgebung Objekte anlegen und veräffentlichen kann. Auch dieser Zugang kann über die genannte E-Mailadresse angefragt werden.
+- Erlaubt das Auslesen aller Objekten eines Anbieters (GET REALESTATE). Das Hochladen von Objekten zu ImmobilienScout24 bedarf eine extra Berechtigung die über restapi@immobilienscout24.de beantragt werden kann. Für diesen Usecase erstellen wir zuerst einen Sandbox-Zugang, damit man in einer Testumgebung Objekte anlegen und veröffentlichen kann. Auch dieser Zugang kann über die genannte E-Mailadresse angefragt werden.
 
 ## Dokumentation
 
