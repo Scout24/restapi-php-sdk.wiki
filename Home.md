@@ -1,6 +1,4 @@
-Um das SDK mit der ImmobilienScout24-API zu nutzen, benötigt man die Berechtigung von ImmobilienScout24 in Form eines Key (Benutzer) und Secret (Passwort). Diese Berechtigung kann kostenlos auf der Website des [ImmobilienScout24 Development Center](http://developer.immobilienscout24.de/rest-api/rest-api-zugang/) beantragt werden.
-
-Die API-[Registrierung](http://rest.immobilienscout24.de/restapi/security/registration) bietet zwei Szenarien, die mit unterschiedlichen Berechtigungen verknüpft sind. Falls du eine Fehlermeldung "403 Acccess Denied" siehst, dann fehlt eine Berechtigung. Sende dann bitte eine E-Mail an restapi@immobilienscout24.de mit deinem oAuthKey und den API-Request, der die Fehlermeldung erzeugt hat.
+Um das SDK mit der ImmobilienScout24-REST-API nutzen zu können, muss man sich für die API-[registrieren](http://rest.immobilienscout24.de/restapi/security/registration), dabei gibt es zwei Szenarien, die mit unterschiedlichen Berechtigungen verknüpft sind. Falls du eine Fehlermeldung "403 Acccess Denied" siehst, dann fehlt eine Berechtigung. Sende dann bitte eine E-Mail an restapi@immobilienscout24.de mit deinem oAuthKey und den API-Request, der die Fehlermeldung erzeugt hat.
 
 Berechtigung "IS24-Komplettbestand":
 - Erlaubt eine Suche über alle Objekten bei Immobilienscout24. Man bekommt aber keine Expose-Berechtigung. Diese kann über dieses [Formular](http://developer.immobilienscout24.de/rest-api/melde-dein-projekt-bei-uns-an) beantragt werden.
