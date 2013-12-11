@@ -66,6 +66,20 @@ $oImmocaster->setContentResultType('json');
 ?>
 ```
 
+## Strict Mode verwenden
+
+Um die Ergebnisse im Strict-Mode zu erhalten, kann mit folgender Zeile auf Strict umgeschaltet werden:
+
+```php
+<?php
+
+$oImmocaster->setStrictMode(true);
+
+?>
+```
+
+Um den Strict-Mode wieder zu deaktivieren, wird anstatt des "true" für den ersten Parameter "false" angegeben.
+
 ## Mit Datenbank verbinden
 
 
