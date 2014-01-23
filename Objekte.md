@@ -98,6 +98,7 @@ Die Funktion liefert Informationen über die Kontaktanfrage zurück.
 #### Parameter
 
 **exposeid** - Die Expose-ID des Anbieters, an den der Kontakt gesendet werden soll.
+
 **request_body** - Der Request-Body wird als XML per String übergeben und enthält alle Infos für den Versand. Infos gibt es unter [http://developerwiki.immobilienscout24.de/wiki/Contact/POST](http://developerwiki.immobilienscout24.de/wiki/Contact/POST)
 
 ## Impressum auslesen
