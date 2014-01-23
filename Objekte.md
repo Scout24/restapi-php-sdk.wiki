@@ -59,6 +59,47 @@ Mit der genannten Funktion erhält man alle Anhänge (Multimedia-Daten) für ein
 
 **attachmentid** - Optional kann der Funktion der Parameter "attachmentid" mit der ID des Anhangs (z.B. ein Bild) mitgegeben werden um nur diesen einzelnen Anhang auszulesen.
 
+## Kontaktanfrage senden
+
+Um dem Anbieter eines Objekts eine Anfrage zu senden benötigt man die Objekt-ID und muss zusätzlich einen Request-Body zusammenstellen und als String übergeben. Die Vorlage für diesen gibt es unter: [http://developerwiki.immobilienscout24.de/wiki/Contact/POST](http://developerwiki.immobilienscout24.de/wiki/Contact/POST)
+
+```php
+<?php
+
+$sRequestBody = '<expose:contactForm
+  xmlns:expose="http://rest.immobilienscout24.de/schema/search/expose/1.0"
+  xmlns:common="http://rest.immobilienscout24.de/schema/common/1.0"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://rest.immobilienscout24.de/schema/search/expose/1.0 expose-1.0.xsd"
+  contactFormType="EMAIL">
+  <firstname>firstname</firstname>
+  <lastname>lastname</lastname>
+  <phoneNumber>phoneNumber</phoneNumber>
+  <emailAddress>emailAddress@mail.de</emailAddress>
+  <appointmentRequested>YES</appointmentRequested>
+  <message>message</message>
+  <address xsi:type="common:Address">
+    <street>street</street>
+    <houseNumber>houseNumber</houseNumber>
+    <postcode>12345</postcode>
+    <city>city</city>
+  </address>
+</expose:contactForm>';	
+$aContactParameter = array('exposeid'=>'12345678','request_body'=>$sRequestBody);
+$resContact = $oImmocaster->sendContact($aContactParameter);
+
+?>
+```
+
+#### Rückgabe
+
+Die Funktion liefert Informationen über die Kontaktanfrage zurück.
+
+#### Parameter
+
+**exposeid** - Die Expose-ID des Anbieters, an den der Kontakt gesendet werden soll.
+**request_body** - Der Request-Body wird als XML per String übergeben und enthält alle Infos für den Versand. Infos gibt es unter [http://developerwiki.immobilienscout24.de/wiki/Contact/POST](http://developerwiki.immobilienscout24.de/wiki/Contact/POST)
+
 ## Impressum auslesen
 
 Für das auslesen des Impressums, dass einem Objekt zugeordnet ist, benötigt man lediglich die ID des Objekts. Mit dieser ID kann dann folgende Funktion aufgerufen werden:
