@@ -1,6 +1,6 @@
 Hier erfahren Sie, wie Sie erweiterte Zusatzinformationen über ein Objekt abfragen. 
 
-**Wichtig: Diese Möglichkeit wird standardmäßig von ImmobilienScout24 deaktiviert. Sollte es Fragen zur Berechtigung mit Key/Secret geben, wenden Sie sich bitte direkt an ImmobilienScout24.**
+**Wichtig: Die Expose-Berechtigng ist in der [API-Registrierung](http://rest.immobilienscout24.de/restapi/security/registration) nur dann enthalten, wenn Sie die Option "Objekte eines bestimmten Anbieters/Börse auswählen". Die andere Option "IS24-Komplettbestand enthält nämlich nicht die Expose-Berechtigung.**
 
 ## Objekt aufrufen
 
@@ -35,6 +35,7 @@ Die Funktion liefert neben allen Daten (Preis, Größe, Informationen, Heizarten
 **exposeid** - Die ID des Exposes ist ein Pflichtparameter. Dieser Parameter steht für die eindeutige ID des Objektes. Arbeitet man mit eigenen Objekten und möchte ein Objekt anhand einer eigenen ID aufrufen, so gibt man als "exposeid" einfach seine ID an und hängt davor ein "ext-" (z.B. "ext-12345678").
 
 **username** - Wird nur beim Aufruf eigener Objekte über die Offer-API benötigt. Hier kann "me" für den eigenen Usernamen verwendet werden. Dafür muss die Applikation zertifiziert werden.
+***Wichtig: wenn Sie das SDK für mehrere Accounts verwenden, können Sie nicht mit "me" arbeiten, sondern müssen den Benutzernamen der jeweiligen Accounts eintragen.
 
 ## Attachments ermitteln
 
