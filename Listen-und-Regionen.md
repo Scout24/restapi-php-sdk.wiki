@@ -176,7 +176,7 @@ Als Rückgabe erhält man eine Liste mit allen Objekten, die man selbst in der A
 
 #### Parameter
 
-**username** - Der Benutzername kann angegeben werden, wird aber per Default mit dem Wert "me" übergeben. Somit werden immer die Objekte des Benutzers ausgelesen, auf den die Applikation zertifiziert wurde.
+**username** - Der Benutzername kann angegeben werden, wird aber per Default mit dem Wert "me" übergeben. Somit werden immer die Objekte des Benutzers ausgelesen, auf den die Applikation zertifiziert wurde. Sie können "me" nicht verwenden, wenn Sie das SDK für mehrere Accounts einsetzen.
 
 **channel** - Channel (Kanal) in dem die Immobilien bei ImmobilienScout24 angelegt wurden (z.B. "IS24" für alle bei ImmobilienScout24 veröffentlichten Objekte, oder auch "homepage" für alle Objekte die bei ImmobilienScout24 beim anlegen für die Homepage veröffentlicht wurden. Hier können auch IDs für Börsen hinterlegt werden.).
 
