@@ -25,7 +25,7 @@ Als Rückgabe erhält man die IDs und Titel der Kanäle in die der User seine In
 
 ## Objektdaten exportieren und ändern
 
-**ACHTUNG: Das Mapping wird demnächst eingestellt. Nutzen Sie also bitte nur das Beispiel, bei dem das XML selbst erzeugt wird. D.h. die Version bei der der Parameter estate['xml'] übergeben wird.**
+**ACHTUNG: Das Mapping wird demnächst eingestellt. Nutzen Sie also bitte nur das Beispiel, bei dem das XML selbst erzeugt wird. D.h. die Version bei der der Parameter estate['xml'] übergeben wird. Hinweise dazu im Abschnitt "Objektdaten exportieren (Mit XML-Parameter)" weiter unten im Text.**
 
 Für den Export von Objektdaten, muss die Applikation zertifiziert sein. Außerdem muss man sicherstellen, dass man in den Kanal (Channel) auch exportieren darf. Für den Export benötigt man außerdem die Rechte von ImmobilienScout24 um den Export durchführen zu dürfen.
 
