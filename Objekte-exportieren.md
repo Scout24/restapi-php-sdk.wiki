@@ -174,6 +174,26 @@ _Alle Parameter sind im SDK in der Datei /Immocaster/Xml/Writer/Immobilienscout/
 
 _Alle Parameter sind im SDK in der Datei /Immocaster/Xml/Writer/Immobilienscout/Housebuy.php zu finden_
 
+## Objektdaten exportieren (Mit XML-Parameter)
+
+Da uns ein paar Nutzer darauf hingewiesen haben, dass sie es einfacher finden das XML selbst zu erzeugen und durchzureichen (wie unter http://developerwiki.immobilienscout24.de/wiki/Import-Export-API beschrieben), wurde ein zusätzlicher Parameter ("xml") zur Verfügung gestellt. Die anderen Pflichtparameter können also weggelassen werden. Somit können im Grunde bereits alle Immobilien-Typen zu ImmobilienScout24 exportiert werden. Hat man den XML-Code erstellt, kann man folgenden Code ausführen:
+
+```php
+<?php
+
+$aParameter = array(
+  'username' => 'USERNAME',
+  'service' => 'immobilienscout',
+  'estate' => array(
+    'xml' => /* ... Kompletter XML Body ... */
+));
+print_r($oImmocaster->exportObject($aParameter));
+
+?>
+```
+
+Bitte daran denken, dass der Wert für xml ein String ist und kein Array. Es wird der komplette XML-Body übergeben. Wie dieser aussieht, wird im IS24 Wiki unter [http://developerwiki.immobilienscout24.de/wiki/Import-Export-API ](http://developerwiki.immobilienscout24.de/wiki/Import-Export-API ) erklärt. Dort gibt es eine Zip-Datei, die Beispiele für alle Objekt-Typen enthält. Der XML Code muss nur aus der Datei per Copy und Paste in den Wert des XML Parameters kopiert werden.
+
 ## Bilder exportieren
 
 Für den Bild-Export muss die Applikation zertifiziert sein und bereits ein Objekt angelegt sein, dem man ein Bild hinzufügen möchte. Das Anlegen von Objekten und Anfügen von Bildern muss in zwei getrennten Schritten geschehen. Deshalb muss man vorerst ein Objekt bei ImmobilienScout24 anlegen, da man die ID des Objekts für den Bild-Export benötigt.
