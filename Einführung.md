@@ -129,22 +129,28 @@ Vor dem zertifizieren einer Applikation muss eine Verbindung zu einer Datenbank 
 
 ```php
 <?php
+$sCertifyURL = 'http://MEINE-AKTUELLE-URL.DE'; // Komplette URL inkl. Parameter auf der das Script eingebunden wird
 if(isset($_GET['main_registration'])||isset($_GET['state']))
 {
-  $aParameter = array(
-    'callback_url'=>'http://meine-immocaster-app.tld/',
-    'verifyApplication'=>true
-  );
-  if($oImmocaster->getAccess($aParameter))
-  {
-    echo 'Registrierung war erfolgreich.';
-  }
+	if(isset($_POST['user'])){ $sUser=$_POST['user']; }
+	if(isset($_GET['user'])){ $sUser=$_GET['user']; }
+	$aParameter = array('callback_url'=>$sCertifyURL.'?user='.$sUser,'verifyApplication'=>true);
+	// Benutzer neu zertifizieren
+	if($oImmocaster->getAccess($aParameter))
+	{
+		print_r($oImmocaster->getAccess($aParameter));
+		echo '<div id="appVerifyInfo">Zertifizierung war erfolgreich.</div>';
+	}
+	else
+	{
+		// Test ob Benutzer schon zertifiziert ist
+		if($oImmocaster->getApplicationTokenAndSecret($sUser))
+		{
+			echo '<div id="appVerifyInfo">Dieser Benutzer ist bereits zertifiziert.</div>';
+		}
+	}
 }
-else
-{
-  echo '<a href="'.$PHP_SELF.'?main_registration=1'.'">
-  Applikation zertifizieren</a>';
-}
+echo '<form action="'.$sCertifyURL.'?main_registration=1" method="post"><div id="appVerifyButton"><strong>Hinweis: Unter IE9 kann es zu Problemen mit der Zertifizierung kommen.</strong><br />Benutzername: <input type="text" name="user" /><br /><em>Der Benutzername sollte nach Möglichkeit gesetzt werden. Standardmäßig wird ansonsten "me" genommen. Somit können aber nicht mehrere User parallel in der Datenbank abgelegt werden. Der gewählte Benutzernamen muss der gleiche wie im Formular auf der nächsten Seite sein, damit der Token richtig zugewiesen werden kann.</em><br /><input type="submit" value="Jetzt zertifizieren" /></div></form>';
 ?>
 ```
 
