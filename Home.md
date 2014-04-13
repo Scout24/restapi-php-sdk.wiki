@@ -52,11 +52,11 @@ Permission "objects of a particular realtor/exchange" :
 ## Documentation (ENG)
 **[Introduction] (https://github.com/Immocaster/php-sdk/wiki/Einführung)**
 
-In the introduction, the basic settings are explained , which are necessary for the use of the SDK. E.g. learn how to connect with the application , or one certified an application to access his own objects.
+In the introduction, the basic settings are explained , which are necessary for the use of the SDK. E.g. learn how to connect with the application, or one certified an application to access his own objects.
 
 **[Lists and Regions](https://github.com/Immocaster/php-sdk/wiki/Listen-und-Regionen)**
 
-This section will show how to complete access lists . This means it is the main information to be returned to a specific search (eg after a region).
+This section will show how to complete access lists. This means it is the main information to be returned to a specific search (eg after a region).
 
 **[Objects ( expose )](https://github.com/Immocaster/php-sdk/wiki/Objekte)**
 
