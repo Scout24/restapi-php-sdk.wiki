@@ -60,12 +60,12 @@ This section will show how to complete access lists . This means it is the main 
 
 **[Objects ( expose )](https://github.com/Immocaster/php-sdk/wiki/Objekte)**
 
-The chapter objects shows how to get all information or media data to a single object ( Expose ) .
+The chapter objects shows how to get all information or media data to a single object (Expose).
 
 **[Provider](https://github.com/Immocaster/php-sdk/wiki/Anbieter)**
 
-Methods to provide information about the broker read , click here.
+Methods to provide information about the broker read, click here.
 
 **[Export Objects](https://github.com/Immocaster/php-sdk/wiki/Objekte-exportieren)**
 
-How to export objects directly to ImmoblienScout24 , click here. In addition, methods are explained for activating and deactivating the objects.
+How to export objects directly to ImmoblienScout24, click here. In addition, methods are explained for activating and deactivating the objects.
