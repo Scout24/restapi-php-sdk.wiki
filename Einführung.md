@@ -114,12 +114,33 @@ $aDatabase = array(
 $oImmocaster->setDataStorage(
   $aDatabase,
   'Immocaster',
-  'MeineTabelle'
+  'MeineTabelle',
+  true
 );
 ?>
 ```
 
 Dieser Code würde eine Tabelle mit dem Namen "MeineTabelle" anlegen. Der zweite Parameter ist der Namespace für die Variablen, die bei der Nutzung des 3-legged-oauths in die Session geschrieben werden müssen.
+
+Es ist darauf zu achten, dass Immocaster für die Zertifizierung der Applikation per Secret und Key eine Session benötigt. Diese erstellt Immocaster automatisch. Ist die Application bereits zertifiziert, kann das automatische Erstellen der Session deaktiviert werden. Hierfür steht ein vierter Parameter innerhalb der Funktion setDataStorage zur Verfügung. Dieser muss einfach auf false gesetzt werden. Das könnte z.B. so aussehen:
+
+```php
+<?php
+$aDatabase = array(
+  'mysql',
+  'Host',
+  'Benutzer',
+  'Passwort',
+  'Datenbankname'
+);
+$oImmocaster->setDataStorage(
+  $aDatabase,
+  null,
+  null,
+  false
+);
+?>
+```
 
 ## Applikation zertifizieren
 
