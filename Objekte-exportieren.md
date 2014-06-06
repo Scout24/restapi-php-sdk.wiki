@@ -1,7 +1,5 @@
 Alle Funktionen zum Exportieren von Objektinformationen und Dateien zu ImmobilienScout24. Hierfür benötigt man eine besondere Berechtigung, die erst von ImmobilienScout24 freigeschaltet werden muss. Sobald die Berechtigung freigeschaltet sind, man die Applikation zertifiziert hat, können Informationen zu ImmobilienScout24 exportiert werden.
 
-**Das Anlegen und Bearbeiten von Kontaktadressen ist noch nicht im SDK enthalten und vorerst auch nicht eingeplant.**
-
 ## Kanäle für die Veröffentlichung ermitteln
 
 Diese Methode ist hilfreich, um die Namen der Kanäle (Channels) zu ermitteln, in die ein Anbieter seine Objekte exportieren darf.
