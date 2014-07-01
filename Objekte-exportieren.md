@@ -23,154 +23,9 @@ Als Rückgabe erhält man die IDs und Titel der Kanäle in die der User seine In
 
 ## Objektdaten exportieren und ändern
 
-**ACHTUNG: Das Mapping wird demnächst eingestellt. Nutzen Sie also bitte nur das Beispiel, bei dem das XML selbst erzeugt wird. D.h. die Version bei der der Parameter estate['xml'] übergeben wird. Hinweise dazu im Abschnitt "Objektdaten exportieren (Mit XML-Parameter)" weiter unten im Text.**
-
 Für den Export von Objektdaten, muss die Applikation zertifiziert sein. Außerdem muss man sicherstellen, dass man in den Kanal (Channel) auch exportieren darf. Für den Export benötigt man außerdem die Rechte von ImmobilienScout24 um den Export durchführen zu dürfen.
 
-```php
-<?php
 
-$aParameter = array(
-  'username' => 'me',
-  'service' => 'immobilienscout',
-  'estate' => array(
-    'type' => 'apartmentBuy',
-    'objectId' => '12345',
-    'title' => 'Tolle Test-Wohnung',
-    // ... weitere Parameter ...
-));
-print_r($oImmocaster->exportObject($aParameter));
-
-?>
-```
-
-#### Rückgabe
-
-Als Rückgabe erhält man die Information, ob der Export erfolgreich war.
-
-#### Pflicht-Parameter für "Wohnung mieten"
-
-**type** - Muss den Wert "apartmentRent" für "Wohnung mieten haben.
-
-**title** - Überschrift/Titel eines Objekts.
-
-**street** - Straße des Objekts.
-
-**houseNumber** - Hausnummer des Objekts.
-
-**zip** - Postleitzahl des Objekts.
-
-**city** - Stadt in der das Objekt liegt.
-
-**showFullAddress** - Gibt an ob die komplette Adresse angezeigt werden soll (true/false).
-
-**baseRentPrice** - Preis für das Objekt.
-
-**hasCourtage** - Gibt an ob es eine Provision für das Objekt gibt (true/false).
-
-**livingSpaceSqm** - Fläche des Objekts in Quadratmeter.
-
-**numberOfRooms** - Anzahl der Zimmer des Objekts.
-
-```php
-<?php
-
-$aParameter = array(
-  'username' => 'me',
-  'service' => 'immobilienscout',
-  'estate' => array(
-    'type' => 'apartmentRent',
-    'title' => 'Meine Test-Wohnung',
-	'street' => 'Andreasstrasse',
-	'houseNumber' => '10',
-	'zip' => '10243',
-	'city' => 'Berlin',
-	'showFullAddress' => false,
-	'baseRentPrice' => 500,
-        'hasCourtage' => false,
-	'livingSpaceSqm' => 80,
-	'numberOfRooms' => 3
-));
-print_r($oImmocaster->exportObject($aParameter));
-
-?>
-```
-
-_Alle Parameter sind im SDK in der Datei /Immocaster/Xml/Writer/Immobilienscout/Apartmentrent.php zu finden_
-
-#### Pflicht-Parameter für "Wohnung kaufen"
-
-**type** - Muss den Wert "apartmentBuy" für "Wohnung kaufen" haben.
-
-**title** - Überschrift/Titel eines Objekts.
-
-**zip** - Postleitzahl des Objekts.
-
-**city** - Stadt in der das Objekt liegt.
-
-**showFullAddress** - Gibt an ob die komplette Adresse angezeigt werden soll (true/false).
-
-**baseBuyPrice** - Preis für das Objekt.
-
-**currency** - Währung der Preisangabe.
-
-**livingSpaceSqm** - Fläche des Objekts in Quadratmeter.
-
-**numberOfRooms** - Anzahl der Zimmer des Objekts.
-
-_Alle Parameter sind im SDK in der Datei /Immocaster/Xml/Writer/Immobilienscout/Apartmentbuy.php zu finden_
-
-#### Pflicht-Parameter für "Haus mieten"
-
-**type** - Muss den Wert "houseRent" für "Haus mieten haben.
-
-**title** - Überschrift/Titel eines Objekts.
-
-**zip** - Postleitzahl des Objekts.
-
-**city** - Stadt in der das Objekt liegt.
-
-**showFullAddress** - Gibt an ob die komplette Adresse angezeigt werden soll (true/false).
-
-**buildingType** - Art der Immobilie: special (Spezial-Immobilie), castle (Burg/Schloß), villa (Villa), 
-houseSemidetached (Reihenhaus), farmhouse (Farm/Bauernhof), bungalow (Bungalow), houseEndTerrace, 
-houseMidTerrace, houseMultyFamily (Mehrfamilienhaus), houseSingleFamily (Einfamilienhaus), default (keine Angabe), other (Andere Immobilie)
-
-**baseRentPrice** - Preis für das Objekt.
-
-**currency** - Währung der Preisangabe.
-
-**livingSpaceSqm** - Fläche des Objekts in Quadratmeter.
-
-**numberOfRooms** - Anzahl der Zimmer des Objekts.
-
-_Alle Parameter sind im SDK in der Datei /Immocaster/Xml/Writer/Immobilienscout/Housetrent.php zu finden_
-
-#### Pflicht-Parameter für "Haus kaufen"
-
-**type** - Muss den Wert "houseBuy" für "Haus kaufen" haben.
-
-**title** - Überschrift/Titel eines Objekts.
-
-**zip** - Postleitzahl des Objekts.
-
-**city** - Stadt in der das Objekt liegt.
-
-**showFullAddress** - Gibt an ob die komplette Adresse angezeigt werden soll (true/false).
-
-**buildingType** - Art der Immobilie: special (Spezial-Immobilie), castle (Burg/Schloß), villa (Villa), houseSemidetached (Reihenhaus), farmhouse (Farm/Bauernhof), bungalow (Bungalow), houseEndTerrace, houseMidTerrace, houseMultyFamily (Mehrfamilienhaus), houseSingleFamily (Einfamilienhaus), default (keine Angabe), other (Andere Immobilie)
-
-**baseBuyPrice** - Preis für das Objekt.
-
-**buyPriceCurrency** - Währung der Preisangabe.
-
-**livingSpaceSqm** - Fläche des Objekts in Quadratmeter.
-
-**plotArea** - Fläche des Grundstücks in Quadratmeter.
-
-**numberOfRooms** - Anzahl der Zimmer des Objekts.
-
-_Alle Parameter sind im SDK in der Datei /Immocaster/Xml/Writer/Immobilienscout/Housebuy.php zu finden_
 
 ## Objektdaten exportieren (Mit XML-Parameter)
 
@@ -186,11 +41,13 @@ $aParameter = array(
     'xml' => /* ... Kompletter XML Body ... */
 ));
 print_r($oImmocaster->exportObject($aParameter));
+// or 
+// print_r($oImmocaster->changeObject($aParameter));
 
 ?>
 ```
 
-Bitte daran denken, dass der Wert für xml ein String ist und kein Array. Es wird der komplette XML-Body übergeben. Wie dieser aussieht, wird im IS24 Wiki unter [http://developerwiki.immobilienscout24.de/wiki/Import-Export-API ](http://developerwiki.immobilienscout24.de/wiki/Import-Export-API ) erklärt. Dort gibt es eine Zip-Datei, die Beispiele für alle Objekt-Typen enthält. Der XML Code muss nur aus der Datei per Copy und Paste in den Wert des XML Parameters kopiert werden.
+Bitte daran denken, dass der Wert für xml ein String ist und kein Array. Es wird der komplette XML-Body übergeben. Wie dieser aussieht, wird im IS24 Wiki unter [http://api.immobilienscout24.de/our-apis/import-export.html ](http://api.immobilienscout24.de/our-apis/import-export.html ) erklärt. Dort gibt es eine Zip-Datei, die Beispiele für alle Objekt-Typen enthält. Der XML Code muss nur aus der Datei per Copy und Paste in den Wert des XML Parameters kopiert werden.
 
 ## Bilder exportieren
 
