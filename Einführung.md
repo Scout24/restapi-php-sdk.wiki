@@ -144,6 +144,8 @@ $oImmocaster->setDataStorage(
 
 ## Applikation zertifizieren
 
+**Bitte benutzt beim Zertifizieren den Username des Maklers. Das muss nicht immer die Kundennummer sein, sondern kann von den Maklern frei vergeben werden.**
+
 **Es ist dringend darauf zu achten, dass das Auslesen von eigenen Objekten über den Channel "Homepage" nicht mit dem Basiszugang von IS24 funktioniert. Hierzu informiert man sich bitte direkt bei ImmobilienScout24.**
 
 Vor dem zertifizieren einer Applikation muss eine Verbindung zu einer Datenbank hergestellt werden. Anschließend kann folgender Code eingebunden und ausgeführt werden:
