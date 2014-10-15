@@ -3,14 +3,14 @@
 **Bitte nutzt zukünftig _nicht_ mehr die XML-Writer Dateien, wir werden sie in naher Zukunft entfernen.
 Ersatz bietet das Senden eines selbst erstellten XML Codes, Hinweise dazu findet ihr [hier](https://github.com/ImmobilienScout24/restapi-php-sdk/wiki/Objekte-exportieren#objektdaten-exportieren-mit-xml-parameter).**
 
-Um das SDK mit der ImmobilienScout24-REST-API nutzen zu können, muss man sich für die API [registrieren](http://rest.immobilienscout24.de/restapi/security/registration), dabei gibt es zwei Szenarien, die mit unterschiedlichen Berechtigungen verknüpft sind. Falls du eine Fehlermeldung "403 Acccess Denied" siehst, dann fehlt eine Berechtigung. Sende dann bitte eine E-Mail an service@immobilienscout24.de mit deinem oAuthKey und den API-Request, der die Fehlermeldung erzeugt hat.
+Um das SDK mit der ImmobilienScout24-REST-API nutzen zu können, muss man sich für die [API registrieren](http://rest.immobilienscout24.de/restapi/security/registration), dabei gibt es zwei Szenarien, die mit unterschiedlichen Berechtigungen verknüpft sind. Falls du eine Fehlermeldung "403 Acccess Denied" siehst, dann fehlt eine Berechtigung. Sende dann bitte eine E-Mail an service@immobilienscout24.de mit deinem API Consumer Key und den API-Request, der die Fehlermeldung erzeugt hat.
 
-Berechtigung "IS24-Komplettbestand":
-- Erlaubt eine Suche über alle Objekten bei Immobilienscout24. Man bekommt aber keine Expose-Berechtigung. Diese kann über dieses [Formular](http://developer.immobilienscout24.de/rest-api/melde-dein-projekt-bei-uns-an) beantragt werden.
+Berechtigung "Komplettbestand Immobilienscout24":
+- Erlaubt eine Suche in allen veröffentlichten Objekten bei Immobilienscout24. Man bekommt aber keine Expose-Berechtigung. Diese kann über eine Mail an service@immobilienscout24.de beantragt werden, in der eine kurze Projektbeschreibung von Nöten ist.
 
-Berechtigung "Objekte eines bestimmten Anbieters/Börse":
+Berechtigung "Kundenwebsite / Immobilienverwaltungssoftware":
 - Erlaubt eine Suche im Objektbestand eines bestimmten Anbieters oder eine Börse. Expose-Berechtigung ist enthalten. Voraussetzung ist, dass der Anbieter über oAuth deine Applikation den Zugriff auf seine Objekte erlaubt. (Diese Abfrage funktioniert nicht, wenn der Anbieter das Produkt "Basis-Account" hat).
-- Erlaubt das Auslesen aller Objekten eines Anbieters (GET REALESTATE). Das Hochladen von Objekten zu ImmobilienScout24 bedarf eine extra Berechtigung die über service@immobilienscout24.de beantragt werden kann. Für diesen Usecase erstellen wir zuerst einen Sandbox-Zugang, damit man in einer Testumgebung Objekte anlegen und veröffentlichen kann. Auch dieser Zugang kann über die genannte E-Mailadresse angefragt werden.
+- Erlaubt das Auslesen, Bearbeiten und Hochladen von Objekten eines Anbieters. Für den Usecase Immobilienverwaltungssoftware erstellen wir zuerst einen Sandbox-Zugang, damit man in einer Testumgebung Objekte anlegen und veröffentlichen kann. Auch dieser Zugang kann über die genannte E-Mailadresse angefragt werden.
 
 ## Dokumentation
 
@@ -39,14 +39,14 @@ Wie man Objekte direkt zu ImmoblienScout24 exportiert erfahren Sie hier. Außerd
 **Please _don't_ use the xml writer files anymore, we will delete them soon.
 Instead of this files, you have to use a self-made XML code, hints you can find [here](https://github.com/ImmobilienScout24/restapi-php-sdk/wiki/Objekte-exportieren#objektdaten-exportieren-mit-xml-parameter).**
 
-To use the SDK with the ImmobilienScout24 REST API, you have to for the API [register](http://rest.immobilienscout24.de/restapi/security/registration), while there are two scenarios with different privileges associated with it. If you see an error message "403 Acccess Denied", then missing a permission. Send then please send an email to service@immobilienscout24.de with your oAuthKey and the API request that generated the error message.
+To use the SDK with the ImmobilienScout24 REST API, you have to for the API [register](http://rest.immobilienscout24.de/restapi/security/registration), while there are two scenarios with different privileges associated with it. If you see an error message "403 Acccess Denied", then missing a permission. Send then please send an email to service@immobilienscout24.de with your API Consumer Key and the API request that generated the error message.
 
-Authorization "IS24 - Complete inventory":
-- Allows a search of all objects in Immobilienscout24. But you get no Expose permission. This can be about this [form](http://developer.immobilienscout24.de/rest-api/melde-dein-projekt-bei-uns-an) requested.
+Permission "content partner":
+- Allows a search of all objects in Immobilienscout24. But you get no Expose permission. These can be requested via an email to service@immobilienscout24.de, in which is a short project description needed.
 
-Permission "objects of a particular realtor/exchange" :
+Permission "customer website / real estate management" :
 - Allows a search on the object stock of a particular company or stock exchange. Expose authorization is contained. This requires that the provider oAuth your application allows access to its objects. (This query will not work if the provider the product "basic account" has).
-- Allows reading of all objects of a provider (GET REAL ESTATE). Uploading Objects to ImmobilienScout24 need an extra authorization which can be requested through service@immobilienscout24.de. For this use case, we first create a sandbox access so you can create and publish objects in a test environment. This approach can also be requested via the said email address.
+- Allows reading, updating and creating of objects of a provider. For the use case real estate management, we first create a sandbox access so you can create and publish objects in a test environment. This approach can also be requested via the said email address.
 
 
 ## Documentation (ENG)
