@@ -186,3 +186,22 @@ Die Zertifizierung erlauft das zertifizieren mehrerer Nutzer. Deshalb sollte imm
 echo '<p>Registrierte Nutzer: ';
 print_r($oImmocaster->getAllApplicationUsers(array('string'=>true)));
 ```
+
+
+## Applikation ohne MySQL Datenbank zertifizieren
+**Dabei wird kein Username benötigt, da dieser vorher für die Datenbank und Folgerequests benötigt wurde. Somit ist nun eine 1-Klick Authentifizierung möglich. Allerdings erhält man "nur" Access Token und Secret, welche für Folgerequests nicht benutzt werden.**
+
+* Mindestens SDK Version 1.1.66 benötigt
+* Schalter für Authentifizierung ohne MySQL Datenbank einschalten:
+```php
+<?php
+/**
+ * Authentifizierung mit oder ohne MySQL Eintrag durchspielen
+ * default,false: MySQL
+ * true: Session
+ */
+$oImmocaster->authenticateWithoutDB(true);
+```
+* Authentifizierung ohne Eingabe von Username starten
+* Auf ImmobilienScout24 SSO Seite einloggen ODER Login bestätigen
+* Response mit Access Token und Token Secret in Codebox erhalten
