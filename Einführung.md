@@ -188,7 +188,7 @@ print_r($oImmocaster->getAllApplicationUsers(array('string'=>true)));
 ```
 
 
-## Applikation ohne MySQL Datenbank zertifizieren
+## Applikation ohne Datenbank zertifizieren
 **Dabei wird kein Username benötigt, da dieser vorher für die Datenbank und Folgerequests benötigt wurde. Somit ist nun eine 1-Klick Authentifizierung möglich. Allerdings erhält man "nur" Access Token und Secret, welche für Folgerequests nicht benutzt werden.**
 
 * Mindestens SDK Version 1.1.66 benötigt
