@@ -53,7 +53,9 @@ Für den Bild-Export muss die Applikation zertifiziert sein und bereits ein Obje
 ```php
 <?php
 
-$aParameter = array('file' => 'testbild.jpg', 'estateid' => '1234567890');
+$aParameter = array('file' => 'testbild.jpg',
+ 'estateid' => '1234567890',
+ 'type' => 'Picture');
 $res = $oImmocaster->exportObjectAttachment($aParameter));
 ?>
 ```
