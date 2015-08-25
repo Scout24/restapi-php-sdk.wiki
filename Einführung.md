@@ -153,7 +153,6 @@ Vor dem zertifizieren einer Applikation muss eine Verbindung zu einer Datenbank 
 ```php
 <?php
 echo '<h2>Zertifizierung einer Applikation durch den Makler</h2><br/>Diese Funktion wurde auskommentiert!<br/><br/>';
-/*
 $sCertifyURL = 'http://MEINE-AKTUELLE-URL.DE'; // Komplette URL inkl. Parameter auf der das Script eingebunden wird
 if(isset($_GET['main_registration'])||isset($_GET['state']))
 {
