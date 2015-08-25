@@ -22,7 +22,7 @@ Natürlich muss "Immocaster/Sdk.php" der richtige Pfad zur Datei "Sdk.php" sein.
 
 ## https verwenden
 
-Standardmäßig nutzt das PHP SDK die Sandbox (Testsystem) mit dem http. Um https zu verwenden kommentieren Sie folgende Funktion ein:
+Standardmäßig nutzt das PHP SDK die Sandbox (Testsystem) mit dem http. Um https zu verwenden, kommentieren Sie folgende Funktion ein:
 ```php
 <?php
 
