@@ -1,16 +1,19 @@
 **english below**
 
-**Bitte nutzt zukünftig _nicht_ mehr die XML-Writer Dateien, wir werden sie in naher Zukunft entfernen.
-Ersatz bietet das Senden eines selbst erstellten XML Codes, Hinweise dazu findet ihr [hier](https://github.com/ImmobilienScout24/restapi-php-sdk/wiki/Objekte-exportieren#objektdaten-exportieren-mit-xml-parameter).**
-
-Um das SDK mit der ImmobilienScout24-REST-API nutzen zu können, muss man sich für die [API registrieren](http://rest.immobilienscout24.de/restapi/security/registration), dabei gibt es zwei Szenarien, die mit unterschiedlichen Berechtigungen verknüpft sind. Falls du eine Fehlermeldung "403 Acccess Denied" siehst, dann fehlt eine Berechtigung. Sende dann bitte eine E-Mail an service@immobilienscout24.de mit deinem API Consumer Key und den API-Request, der die Fehlermeldung erzeugt hat.
+Um das SDK mit der ImmobilienScout24-REST-API nutzen zu können, muss man sich für die [API registrieren](http://rest.immobilienscout24.de/restapi/security/registration), dabei gibt es zwei Szenarien, die mit unterschiedlichen Berechtigungen verknüpft sind.
 
 Berechtigung "Komplettbestand Immobilienscout24":
-- Erlaubt eine Suche in allen veröffentlichten Objekten bei Immobilienscout24. Man bekommt aber keine Expose-Berechtigung. Diese kann über eine Mail an service@immobilienscout24.de beantragt werden, in der eine kurze Projektbeschreibung von Nöten ist.
+- Dieser Zugang hat vorerst keine Berechtigungen.
+- Sende eine E-Mail an service@immobilienscout24.de mit deinem Key und deiner Idee mit der Bitte um Prüfung/Freischaltung für den Komplettbestand.
 
 Berechtigung "Kundenwebsite / Immobilienverwaltungssoftware":
-- Erlaubt eine Suche im Objektbestand eines bestimmten Anbieters oder eine Börse. Expose-Berechtigung ist enthalten. Voraussetzung ist, dass der Anbieter über oAuth deine Applikation den Zugriff auf seine Objekte erlaubt. (Diese Abfrage funktioniert nicht, wenn der Anbieter das Produkt "Basis-Account" hat).
-- Erlaubt das Auslesen, Bearbeiten und Hochladen von Objekten eines Anbieters. Für den Usecase Immobilienverwaltungssoftware erstellen wir zuerst einen Sandbox-Zugang, damit man in einer Testumgebung Objekte anlegen und veröffentlichen kann. Auch dieser Zugang kann über die genannte E-Mailadresse angefragt werden.
+- Fordere ein Sandbox System via Mail an service@immobilienscout24.de in welcher Du deinen Namen nennst und dein Projekt beschreibst.
+- Du kannst Objekte eines Anbieters anzeigen, indem die Search- oder Expose-API genutzt wird (Customer website tutorial)
+- Du kannst Objekte, Kontaktadressen und Multimediaanhäge mit der Import-API anzeigen, bearbeiten und löschen (GETALL Realestate oder DELETE Attachment)
+- Bitte verwende die Expose Kontaktanfrage wenn du im Exposé ein Kontaktformular einbauen möchtest.
+
+Fehlende Berechtigung (403 Access Denied):
+- Sende bitte eine E-Mail an service@immobilienscout24.de mit deinem API Consumer Key und den API-Request, der die Fehlermeldung erzeugt hat.
 
 ## Dokumentation
 
