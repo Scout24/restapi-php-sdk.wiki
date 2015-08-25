@@ -20,6 +20,19 @@ $oImmocaster = Immocaster_Sdk::getInstance('is24',$sImmobilienScout24Key,$sImmob
 
 Natürlich muss "Immocaster/Sdk.php" der richtige Pfad zur Datei "Sdk.php" sein. Nach erfolgreicher Verbindung kann man nun mit weiteren Anfragen an die API starten. Es muss darauf geachtet werden, welchen Key man angefordert hat. Standardmäßig versucht sich das Immocaster SDK mit der Sandbox zu verbinden. Sollten Key und Secret für den Live-Bestand von ImmobilienScout24 sein, muss man in den Live-Modus umschalten. Außerdem wir empfohlen mit cURL zu arbeiten, da es sonst teilweise zu Problemen auf manchen Servern kommen kann.
 
+## https verwenden
+
+Standardmäßig nutzt das PHP SDK die Sandbox (Testsystem) mit dem http. Um https zu verwenden kommentieren Sie folgende Funktion ein:
+```php
+<?php
+
+$oImmocaster->useHttps(true);
+
+?>
+```
+
+Zusätzlich müssen Sie (nächster Schritt) die Request URL auf 'sandbox' oder 'live' setzen, je nachdem welches System Sie ansprechen möchten.
+
 ## Mit Live-Daten arbeiten
 
 Standardmäßig nutzt Immocaster die Sandbox von ImmobilienScout24, welche Testobjekte zur Verfügung stellt. Um mit echten Daten arbeiten zu können, benötigen Sie die Berechtigung für Ihren Key und Secret von ImmobilienScout24. Sofern die Berechtigung für die Arbeit mit Live-Daten besteht, muss folgender Code ergänzt werden um vom Sandbox-Modus in den Live-Modus zu wechseln:
