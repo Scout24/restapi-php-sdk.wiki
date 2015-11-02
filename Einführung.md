@@ -161,7 +161,7 @@ $oImmocaster->setDataStorage(
 
 **Es ist dringend darauf zu achten, dass das Auslesen von eigenen Objekten über den Channel "Homepage" nicht mit dem Basiszugang von IS24 funktioniert. Hierzu informiert man sich bitte direkt bei ImmobilienScout24.**
 
-Vor dem zertifizieren einer Applikation muss eine Verbindung zu einer Datenbank hergestellt werden. Anschließend kann folgender Code eingebunden und ausgeführt werden:
+Vor dem zertifizieren einer Applikation muss eine Verbindung zu einer Datenbank hergestellt werden. Das Debugging (enableRequestDebug) muss ausgeschaltet sein! Anschließend kann folgender Code eingebunden und ausgeführt werden:
 
 ```php
 <?php
@@ -211,6 +211,7 @@ print_r($oImmocaster->getAllApplicationUsers(array('string'=>true)));
 **Dabei wird kein Username benötigt, da dieser vorher für die Datenbank und Folgerequests benötigt wurde. Somit ist nun eine 1-Klick Authentifizierung möglich. Allerdings erhält man "nur" Access Token und Secret, welche für Folgerequests nicht benutzt werden.**
 
 * Mindestens SDK Version 1.1.66 benötigt
+* Debuggung (enableRequestDebug) ausschalten.
 * Schalter für Authentifizierung ohne MySQL Datenbank einschalten:
 ```php
 <?php
