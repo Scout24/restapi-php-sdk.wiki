@@ -96,7 +96,7 @@ Um den Strict-Mode wieder zu deaktivieren, wird anstatt des "true" für den erst
 ## Mit Datenbank verbinden
 
 
-Für einige Abfragen wird eine MySql-Datenbank benötigt. Innerhalb der Datenbank wird ein AccessToken beim zertifizieren der Applikation gespeichert. Dieser wird benötigt um das 3-legged-oauth von ImmobilienScout24 zu nutzen und z. B. die Suche auf Maklerobjekte einzugrenzen. Folgender Code legt eine Tabelle in der Datenbank an in der später der AccessToken gespeichert wird:
+Für einige Abfragen wird eine lokale MySql-Datenbank benötigt. Innerhalb dieser selbst erstellten Datenbank wird ein AccessToken beim zertifizieren der Applikation gespeichert. Dieser wird benötigt um das 3-legged-oauth von ImmobilienScout24 zu nutzen und z. B. die Suche auf Maklerobjekte einzugrenzen. Folgender Code legt eine Tabelle in der Datenbank an in der später der AccessToken gespeichert wird:
 
 ```php
 <?php
